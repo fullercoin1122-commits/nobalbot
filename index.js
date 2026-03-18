@@ -76,5 +76,5 @@ We will get back to you soon!
 
 app.get('/', (req, res) => res.send('Nobal City Bot is running! 🏙️'));
 
-client.login('MTQ4MzkwNzQzNjcxNTgzOTcxMQ.G5MPMX.z5Wog0UnaDzzQO6UJokA8kMRrvbR3EuF2rSPSc');;
+client.login(process.env.BOT_TOKEN);
 app.listen(3000, () => console.log('🚀 API running on port 3000'));
