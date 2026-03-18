@@ -14,7 +14,7 @@ const client = new Client({
   ]
 });
 
-const BOT_TOKEN = 'MTQ4MzkwNzQzNjcxNTgzOTcxMQ.G5MPMX.z5Wog0UnaDzzQO6UJokA8kMRrvbR3EuF2rSPSc';
+const BOT_TOKEN = process.env.BOT_TOKEN;
 
 client.once('ready', () => {
   console.log(`✅ Bot is online as ${client.user.tag}`);
